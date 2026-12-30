@@ -1,6 +1,6 @@
 # Hi there, I'm Dhaval Jethva! 👋
 
-I'm a passionate Web Developer with over 3 years of experience specializing in **Core PHP**, **MySQL**, **Bootstrap** (3/4/5), and the **Laravel** framework.
+Hello, I’m Dhaval Jethva — Backend Architect & Developer (PHP/Laravel) with 6+ years’ experience overall building custom ERPs, automation, API & web utilities and scalable web applications with Core PHP, Laravel, MySQL and REST APIs. Based in Rajkot, Gujarat. Open to new projects.
 
 ## 🚀 Skills & Technologies
 - **Languages:** PHP, MySQL, Java Script, JQuery 
